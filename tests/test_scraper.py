@@ -2,8 +2,8 @@ import os
 
 import requests
 
-from ..scraper import get_book_data
-from ..scraper import scrape_books
+from scraper import get_book_data
+from scraper import scrape_books
 import pytest
 
 

@@ -135,10 +135,10 @@ def scrape_books(n=1, is_save=False, filename='artifacts/books_data.txt'):
     return result
 
 
-if __name__ == "__scraper__":
-
+if __name__ == "__main__":
+    print("Scraper is activated")
     schedule.every().day.at("19:00").do(scrape_books, n=50, is_save=True)
 
     while True:
         schedule.run_pending()
-        time.sleep(60)
+        time.sleep(59)

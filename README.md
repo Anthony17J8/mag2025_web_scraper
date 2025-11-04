@@ -1,4 +1,4 @@
-# Web-scraber
+# Web-scraper
 
 **Описание**:   
 ``
@@ -16,3 +16,25 @@
 
 ### Инструкция по запуску:
 
+1) Скачать исходники проекта по [ссылке](https://github.com/Anthony17J8/mag2025_web_scraper/archive/refs/heads/main.zip)
+2) Распаковать в нужную директорию
+3) Создать виртуальное окружение. Для этого внутри корневой директории проекта выполнить команду:
+```bash
+python -m venv venv
+```
+4) Выполнить активацию виртуального окружения:
+```bash
+source ./venv/bin/activate
+```
+5) Выполнить установку требуемых зависимостей:
+```bash
+pip install -r requirements.txt
+```
+6) Запустить тесты, убедиться в их успешном выполнении:
+```
+python -m pytest tests/test_scraper.py
+```
+7) Запуск проекта
+```bash
+python scaper.py
+```
